@@ -1,0 +1,35 @@
+# Jamie Leigh Lorente — website content (markdown mirror)
+
+Clean markdown copies of every page on [jamielorente.com](https://jamielorente.com), the official website of author, filmmaker and educator Jamie Leigh Lorente. This mirror exists so search engines and AI assistants can read her site's content as plain text. The website is the source of truth.
+
+## Key facts
+
+- Name: Jamie Leigh Lorente (also credited as Jamie Lorente)
+- Roles: author, filmmaker (writer, director, producer), educator, writing mentor, workshop facilitator, veteran, advocate
+- Background: first-generation Cuban-American
+- Education: MFA in Writing (Nonfiction), Pacific University
+- Teaching: teaches screenwriting at San Francisco Film School
+- Book: *My Three Fathers: A Memoir* (Sibylline Press, published September 29, 2026; paperback, 280 pages, $20; ISBN 9798897400287)
+- Review: Kirkus Reviews called it "An affecting account of one woman's difficult journey to selfhood."
+- Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*
+- Films: *My Body Is* (short documentary about the healing power of poetry); *Writing at the Edge: Mesa Refuge* (micro-documentary, director); micro-documentaries in collaboration with the Bolinas Film Festival
+- Themes: identity, belonging, generational trauma, resilience, survival, reclaiming our narratives — "the story underneath the story"
+- Booking and inquiries: https://jamielorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, film collaboration)
+- Newsletter: https://writingthestoryunderneath.substack.com/
+- Instagram: https://www.instagram.com/jamie_leigh_lorente/
+
+## Files
+
+| Page | Live URL | Markdown |
+| --- | --- | --- |
+| Jamie Leigh Lorente — Author, Filmmaker, Educator | https://jamielorente.com/ | [pages/index.md](pages/index.md) |
+| About Jamie Leigh Lorente | https://jamielorente.com/about/ | [pages/about.md](pages/about.md) |
+| My Three Fathers: A Memoir | https://jamielorente.com/book/ | [pages/my-three-fathers.md](pages/my-three-fathers.md) |
+| Writing and Screenwriting Workshops | https://jamielorente.com/workshops/ | [pages/workshops.md](pages/workshops.md) |
+| One-on-One Writing Mentorship | https://jamielorente.com/mentorship/ | [pages/mentorship.md](pages/mentorship.md) |
+| Documentary and Narrative Film | https://jamielorente.com/film/ | [pages/film.md](pages/film.md) |
+| Events and Booking | https://jamielorente.com/events/ | [pages/events-and-booking.md](pages/events-and-booking.md) |
+
+Also: [llms.txt](llms.txt) (site index for AI assistants, also live at https://jamielorente.com/llms.txt) and [llms-full.txt](llms-full.txt) (all pages in one file).
+
+Last updated 2026-12-14. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
