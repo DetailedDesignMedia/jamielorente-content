@@ -18,6 +18,8 @@ A daughter’s ten-year journey to understand the three fathers who shaped her, 
 
 → [Invite Jamie to your event](https://jamielorente.com/events/#invite)
 
+Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) · [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) · [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
+
 ## About the book
 
 As the mother of three sons, Jamie is determined to give her boys the stability and presence she never had. To do that, she has to understand the men who shaped her own choices in life and in love.
@@ -30,7 +32,9 @@ She reconnects with her biological father, a Cuban exile living on an aging wood
 
 > “An affecting account of one woman’s difficult journey to selfhood.”
 >
-> Kirkus Reviews
+> [Kirkus Reviews](https://www.kirkusreviews.com/book-reviews/jamie-leigh-lorente/my-three-fathers/)
+
+[Read reader reviews on Goodreads](https://www.goodreads.com/book/show/245207170)
 
 ## Interviews and media
 

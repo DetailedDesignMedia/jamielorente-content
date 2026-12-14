@@ -26,11 +26,13 @@ Paperback, 280 pages. Published September 29, 2026 by Sibylline Press.
 
 > “An affecting account of one woman’s difficult journey to selfhood.”
 >
-> Kirkus Reviews
+> [Kirkus Reviews](https://www.kirkusreviews.com/book-reviews/jamie-leigh-lorente/my-three-fathers/)
 
 → [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
 → [Read about the book](https://jamielorente.com/book/)
+
+Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) · [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) · [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
 
 ## Workshops, mentorship and film
 
