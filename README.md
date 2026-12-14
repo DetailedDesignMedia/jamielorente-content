@@ -13,6 +13,7 @@ Clean markdown copies of every page on [jamielorente.com](https://jamielorente.c
 - Where to buy: Sibylline Press (https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir), Bookshop.org (https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287), Amazon (https://www.amazon.com/dp/B0G6SRBPN2), Barnes & Noble (https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or any local bookstore
 - Review: Kirkus Reviews called it "An affecting account of one woman's difficult journey to selfhood." (https://www.kirkusreviews.com/book-reviews/jamie-leigh-lorente/my-three-fathers/)
 - Goodreads: book https://www.goodreads.com/book/show/245207170; author profile https://www.goodreads.com/author/show/65177977.Jamie_Leigh_Lorente
+- Wikidata: Jamie Leigh Lorente https://www.wikidata.org/wiki/Q142574953; My Three Fathers https://www.wikidata.org/wiki/Q142575061
 - Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*
 - Films: *My Body Is* (short documentary about the healing power of poetry); *Writing at the Edge: Mesa Refuge* (micro-documentary, director); micro-documentaries in collaboration with the Bolinas Film Festival
 - Themes: identity, belonging, generational trauma, resilience, survival, reclaiming our narratives — "the story underneath the story"
