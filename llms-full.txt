@@ -378,7 +378,7 @@ Jamie uses this information only to read and reply to your inquiry. Each inquiry
 
 The site is hosted on a Cloudways server and delivered through Cloudflare. Like most websites, these services keep standard technical logs, such as IP address, browser type and the pages requested, to keep the site secure and working. Cloudflare may set a strictly necessary security cookie.
 
-The site does not use analytics, advertising trackers or marketing cookies. Its fonts are hosted on the site itself.
+Visits are counted with Cloudflare Web Analytics, which does not use cookies or follow you to other sites. The site has no advertising trackers or marketing cookies, and its fonts are hosted on the site itself.
 
 ## Embedded videos and links to other sites
 
