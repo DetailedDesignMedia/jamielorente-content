@@ -18,13 +18,13 @@ This policy explains what happens to information you share on jamielorente.com, 
 
 ## Information you send through the inquiry form
 
-When you send an inquiry, the form collects your name, email address and message, plus anything you choose to add: your organization, the type of inquiry, a proposed date and a location.
+When you send an inquiry, the form collects your name, email address, and message, plus anything you choose to add: your organization, the type of inquiry, a proposed date, and a location.
 
 Jamie uses this information only to read and reply to your inquiry. Each inquiry is saved in the website’s private admin area and emailed to Jamie. The email is delivered by Brevo, a transactional email service.
 
 ## Information collected automatically
 
-The site is hosted on a Cloudways server and delivered through Cloudflare. Like most websites, these services keep standard technical logs, such as IP address, browser type and the pages requested, to keep the site secure and working. Cloudflare may set a strictly necessary security cookie.
+The site is hosted on a Cloudways server and delivered through Cloudflare. Like most websites, these services keep standard technical logs, such as IP address, browser type, and the pages requested, to keep the site secure and working. Cloudflare may set a strictly necessary security cookie.
 
 Visits are counted with Cloudflare Web Analytics, which does not use cookies or follow you to other sites. The site has no advertising trackers or marketing cookies, and its fonts are hosted on the site itself.
 
@@ -32,7 +32,7 @@ Visits are counted with Cloudflare Web Analytics, which does not use cookies or 
 
 The Film page embeds videos from YouTube. When that page loads or you play it, YouTube (Google) may collect information under Google’s own privacy policy.
 
-Links to Substack, Instagram, Sibylline Press, Bookshop.org, Amazon, Barnes & Noble, Goodreads and other sites lead to services with their own privacy policies. Subscribing to Jamie’s newsletter happens on Substack, not on this site.
+Links to Substack, Instagram, Sibylline Press, Bookshop.org, Amazon, Barnes & Noble, Goodreads, and other sites lead to services with their own privacy policies. Subscribing to Jamie’s newsletter happens on Substack, not on this site.
 
 ## Sharing and retention
 
@@ -42,7 +42,7 @@ Inquiries are kept for as long as they are useful for corresponding with you and
 
 ## Your choices
 
-To see, correct or delete the information you have sent, [send a request through the inquiry form](https://jamielorente.com/events/#invite). You will get a reply by email.
+To see, correct, or delete the information you have sent, [send a request through the inquiry form](https://jamielorente.com/events/#invite). You will get a reply by email.
 
 This site is not directed to children under 13 and does not knowingly collect their information.
 

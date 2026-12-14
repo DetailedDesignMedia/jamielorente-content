@@ -1,7 +1,7 @@
 ---
 title: "About Jamie Leigh Lorente"
 url: https://jamielorente.com/about/
-description: "Jamie Leigh Lorente is a first-generation Cuban-American writer, filmmaker, educator, veteran and advocate who teaches screenwriting at San Francisco Film School."
+description: "Jamie Leigh Lorente is a first-generation Cuban-American writer, filmmaker, educator, veteran, and advocate who teaches screenwriting at San Francisco Film School."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
 ---
@@ -28,7 +28,7 @@ Across disciplines, her creative practice is rooted in a fascination with the st
 
 - MFA in Writing (Nonfiction), Pacific University
 - Teaches screenwriting at San Francisco Film School
-- Writing mentor for memoir, creative nonfiction and screenwriting
+- Writing mentor for memoir, creative nonfiction, and screenwriting
 - Workshop facilitator for writing communities and organizations
 
 ## Published work
@@ -43,7 +43,7 @@ Across disciplines, her creative practice is rooted in a fascination with the st
 
 She writes to reclaim the body and reframe the narrative of survival.
 
-Identity, belonging, generational trauma and resilience run through her memoir, her teaching and her films, along with the human capacity for transformation.
+Identity, belonging, generational trauma, and resilience run through her memoir, her teaching, and her films, along with the human capacity for transformation.
 
 ## Bio and headshot for organizers
 

@@ -1,16 +1,16 @@
 ---
 title: "Events and Booking"
 url: https://jamielorente.com/events/
-description: "Readings, author talks and workshops with Jamie Leigh Lorente, and how to invite her to your book club, event, podcast or classroom."
+description: "Readings, author talks, and workshops with Jamie Leigh Lorente, and how to invite her to your book club, event, podcast, or classroom."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
 ---
 
 # Events and Booking
 
-## Readings, talks and appearances
+## Readings, talks, and appearances
 
-Find Jamie’s upcoming and past events, or invite her to your book club, classroom, festival, podcast or organization.
+Find Jamie’s upcoming and past events, or invite her to your book club, classroom, festival, podcast, or organization.
 
 → [Invite Jamie](https://jamielorente.com/events/#invite)
 
@@ -28,7 +28,7 @@ No public events are scheduled right now. New dates are announced on [Jamie’s 
 
 ## Invite Jamie
 
-Author talks, readings, book clubs, literary events, speaking engagements, panels, podcasts, media interviews, workshops, retreats, guest teaching, mentorship and film collaborations.
+Author talks, readings, book clubs, literary events, speaking engagements, panels, podcasts, media interviews, workshops, retreats, guest teaching, mentorship, and film collaborations.
 
 Tell her a little about what you have in mind and she will be in touch.
 

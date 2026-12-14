@@ -1,7 +1,7 @@
 ---
 title: "One-on-One Writing Mentorship"
 url: https://jamielorente.com/mentorship/
-description: "One-on-one writing mentorship with Jamie Leigh Lorente for memoir, creative nonfiction, screenwriting and book-to-screen adaptation."
+description: "One-on-one writing mentorship with Jamie Leigh Lorente for memoir, creative nonfiction, screenwriting, and book-to-screen adaptation."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
 ---
@@ -26,7 +26,7 @@ Every writer has a story only they can tell. My role as a writing mentor is to h
 
 ## Who it’s for
 
-Writers working on memoir, creative nonfiction, screenplays or adaptations, whether you are finding your way into a first draft or revising a finished manuscript.
+Writers working on memoir, creative nonfiction, screenplays, or adaptations, whether you are finding your way into a first draft or revising a finished manuscript.
 
 Mentorship is individual guidance, separate from Jamie’s group workshops.
 

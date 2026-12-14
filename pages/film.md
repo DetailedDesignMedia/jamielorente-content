@@ -1,7 +1,7 @@
 ---
 title: "Documentary and Narrative Film"
 url: https://jamielorente.com/film/
-description: "Documentary and narrative film work by Jamie Leigh Lorente, writer, director and producer, including the short documentary My Body Is."
+description: "Documentary and narrative film work by Jamie Leigh Lorente, writer, director, and producer, including the short documentary My Body Is."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
 ---
@@ -10,7 +10,7 @@ last_updated: 2026-12-14
 
 ## Documentary and narrative film
 
-Jamie works across documentary and narrative storytelling, drawn to character-driven stories about identity, the body and the narratives we inherit.
+Jamie works across documentary and narrative storytelling, drawn to character-driven stories about identity, the body, and the narratives we inherit.
 
 → [Start a film conversation](https://jamielorente.com/events/?inquiry=film#invite)
 
@@ -36,10 +36,10 @@ A short portrait of the Mesa Refuge writers’ residency.
 
 ## Narrative film and television
 
-Jamie writes for the screen and teaches screenwriting at San Francisco Film School. Her narrative work centers on character, emotional journeys, subtext and visual storytelling.
+Jamie writes for the screen and teaches screenwriting at San Francisco Film School. Her narrative work centers on character, emotional journeys, subtext, and visual storytelling.
 
 ## Creative collaboration
 
-Jamie welcomes conversations with filmmakers, producers, artists and organizations about meaningful, character-driven stories.
+Jamie welcomes conversations with filmmakers, producers, artists, and organizations about meaningful, character-driven stories.
 
 → [Start a film conversation](https://jamielorente.com/events/?inquiry=film#invite)

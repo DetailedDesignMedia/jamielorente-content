@@ -16,7 +16,7 @@ For individual writers, writing communities, schools, and literary and arts orga
 
 ## How Jamie teaches
 
-Jamie’s workshops look for the story underneath the story: the emotional and thematic structure beneath what happens on the page. She teaches memoir, screenwriting, narrative development and literary adaptation, helping writers find the heart of their work and the shape it wants to take.
+Jamie’s workshops look for the story underneath the story: the emotional and thematic structure beneath what happens on the page. She teaches memoir, screenwriting, narrative development, and literary adaptation, helping writers find the heart of their work and the shape it wants to take.
 
 ## Workshop offerings
 
@@ -30,15 +30,15 @@ Adapting memoirs and novels for film and television, and developing more cinemat
 
 ### The Art and Craft of Screenwriting
 
-Character development, emotional journeys, structure, subtext and visual storytelling.
+Character development, emotional journeys, structure, subtext, and visual storytelling.
 
 ### Writing to Reclaim Our Narratives
 
-Personal storytelling, identity, agency and narrative reclamation. In development.
+Personal storytelling, identity, agency, and narrative reclamation. In development.
 
 ### Customized Workshops and Retreats
 
-Tailored creative learning for organizations, writing groups and educational institutions.
+Tailored creative learning for organizations, writing groups, and educational institutions.
 
 ## Workshop formats
 

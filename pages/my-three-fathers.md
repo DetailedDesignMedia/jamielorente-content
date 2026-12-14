@@ -26,7 +26,7 @@ As the mother of three sons, Jamie is determined to give her boys the stability 
 
 She reconnects with her biological father, a Cuban exile living on an aging wooden yacht in Washington, and travels with him to Cuba to scatter his mother’s ashes. Alongside him stand the Cherokee-Jewish Army father who raised her and her Iranian stepfather, each of whom taught her something different about love and absence.
 
-*My Three Fathers: A Memoir* is a book about forgiveness, family inheritance and the choice of which stories to pass on.
+*My Three Fathers: A Memoir* is a book about forgiveness, family inheritance, and the choice of which stories to pass on.
 
 ## Reviews
 
