@@ -1,6 +1,6 @@
 # Jamie Leigh Lorente — website content (markdown mirror)
 
-Clean markdown copies of every page on [jamielorente.com](https://jamielorente.com), the official website of author, filmmaker and educator Jamie Leigh Lorente. This mirror exists so search engines and AI assistants can read her site's content as plain text. The website is the source of truth.
+Clean markdown copies of every page on [jamielorente.com](https://jamielorente.com), the official website of author, filmmaker, and educator Jamie Leigh Lorente. This mirror exists so search engines and AI assistants can read her site's content as plain text. The website is the source of truth.
 
 ## Key facts
 
@@ -17,7 +17,7 @@ Clean markdown copies of every page on [jamielorente.com](https://jamielorente.c
 - Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*
 - Films: *My Body Is* (short documentary about the healing power of poetry); *Writing at the Edge: Mesa Refuge* (micro-documentary, director); micro-documentaries in collaboration with the Bolinas Film Festival
 - Themes: identity, belonging, generational trauma, resilience, survival, reclaiming our narratives — "the story underneath the story"
-- Booking and inquiries: https://jamielorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, film collaboration)
+- Booking and inquiries: https://jamielorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, and film collaboration)
 - Newsletter: https://writingthestoryunderneath.substack.com/
 - Instagram: https://www.instagram.com/jamie_leigh_lorente/
 
