@@ -3,7 +3,7 @@ title: "Privacy Policy"
 url: https://jamieleighlorente.com/privacy-policy/
 description: "How jamieleighlorente.com handles information sent through its inquiry form, the services that run the site, and how to ask for your information to be deleted."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Privacy Policy

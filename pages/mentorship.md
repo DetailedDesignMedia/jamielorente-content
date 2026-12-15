@@ -3,7 +3,7 @@ title: "One-on-One Writing Mentorship"
 url: https://jamieleighlorente.com/mentorship/
 description: "One-on-one writing mentorship with Jamie Leigh Lorente for memoir, creative nonfiction, screenwriting, and book-to-screen adaptation."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # One-on-One Writing Mentorship

@@ -3,7 +3,7 @@ title: "Writing and Screenwriting Workshops"
 url: https://jamieleighlorente.com/workshops/
 description: "Writing and screenwriting workshops with Jamie Leigh Lorente for writers, writing communities, schools, and literary and arts organizations, virtual or in person."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Writing and Screenwriting Workshops

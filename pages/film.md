@@ -3,7 +3,7 @@ title: "Documentary and Narrative Film"
 url: https://jamieleighlorente.com/film/
 description: "Documentary and narrative film work by Jamie Leigh Lorente, writer, director, and producer, including the short documentary My Body Is."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Documentary and Narrative Film

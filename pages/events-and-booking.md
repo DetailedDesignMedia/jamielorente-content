@@ -3,7 +3,7 @@ title: "Events and Booking"
 url: https://jamieleighlorente.com/events/
 description: "Readings, author talks, and workshops with Jamie Leigh Lorente, and how to invite her to your book club, event, podcast, or classroom."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Events and Booking
@@ -20,6 +20,7 @@ No public events are scheduled right now. New dates are announced on [Jamie’s 
 
 ## Past events and media
 
+- **October 30, 2026** · An Evening with Jamie Leigh Lorente at Karin Clarke Gallery, Eugene, Oregon: Reading. Conversation. Book Signing. Books available from J. Michael Books.
 - **October 29, 2026** · Book launch at Powell’s City of Books, Portland, in conversation with Sonya Lea
 - **October 8, 2026** · Reading at Third Place Books, Seattle
 - [Let’s Talk Memoir, episode 260](https://ronitplank.com/2026/09/22/lets-talk-memoir-episode-260-jamie-leigh-lorente/) · Podcast conversation with host Ronit Plank (September 22, 2026)

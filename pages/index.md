@@ -3,7 +3,7 @@ title: "Jamie Leigh Lorente — Author, Filmmaker, Educator"
 url: https://jamieleighlorente.com/
 description: "Jamie Leigh Lorente is a Cuban-American writer, filmmaker, and educator, and the author of My Three Fathers: A Memoir (Sibylline Press, 2026)."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Jamie Leigh Lorente — Author, Filmmaker, Educator

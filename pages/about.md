@@ -3,7 +3,7 @@ title: "About Jamie Leigh Lorente"
 url: https://jamieleighlorente.com/about/
 description: "Jamie Leigh Lorente is a first-generation Cuban-American writer, filmmaker, educator, veteran, and advocate who teaches screenwriting at San Francisco Film School."
 author: Jamie Leigh Lorente
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # About Jamie Leigh Lorente
@@ -18,7 +18,7 @@ Photo: Andrea Salazar
 
 ## Biography
 
-Jamie Leigh Lorente is a first-generation Cuban-American writer, filmmaker, educator, veteran, and advocate. She is the author of *My Three Fathers: A Memoir* (Sibylline Press, 2026). Her work also appears in *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*, and *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022).
+Jamie Leigh Lorente is a first-generation Cuban-American writer, filmmaker, educator, veteran, and advocate. She is the author of *My Three Fathers: A Memoir* (Sibylline Press, 2026). Her work also appears in *My Teeth Don't Chew on Shrapnel*, *Onward*, and *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022).
 
 Drawing on her multicultural upbringing, military service, and background in advocacy, Jamie explores the intersections of identity, belonging, generational trauma, resilience, and the human capacity for transformation. She writes to reclaim the body and reframe the narrative of survival.
 
@@ -40,7 +40,6 @@ Across disciplines, her creative practice is rooted in a fascination with the st
 - *My Three Fathers: A Memoir* (Sibylline Press, 2026)
 - *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022)
 - *My Teeth Don't Chew on Shrapnel*
-- *Nailed Magazine*
 - *Onward*
 
 ## Themes in her work
