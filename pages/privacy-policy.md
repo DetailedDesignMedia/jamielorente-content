@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
-url: https://jamielorente.com/privacy-policy/
-description: "How jamielorente.com handles information sent through its inquiry form, the services that run the site, and how to ask for your information to be deleted."
+url: https://jamieleighlorente.com/privacy-policy/
+description: "How jamieleighlorente.com handles information sent through its inquiry form, the services that run the site, and how to ask for your information to be deleted."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
 ---
@@ -14,7 +14,7 @@ What this website collects, why, and how to have your information removed.
 
 ## Who this policy covers
 
-This policy explains what happens to information you share on jamielorente.com, the website of author Jamie Leigh Lorente.
+This policy explains what happens to information you share on jamieleighlorente.com, the website of author Jamie Leigh Lorente.
 
 ## Information you send through the inquiry form
 
@@ -42,7 +42,7 @@ Inquiries are kept for as long as they are useful for corresponding with you and
 
 ## Your choices
 
-To see, correct, or delete the information you have sent, [send a request through the inquiry form](https://jamielorente.com/events/#invite). You will get a reply by email.
+To see, correct, or delete the information you have sent, [send a request through the inquiry form](https://jamieleighlorente.com/events/#invite). You will get a reply by email.
 
 This site is not directed to children under 13 and does not knowingly collect their information.
 

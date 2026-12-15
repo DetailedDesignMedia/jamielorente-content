@@ -1,6 +1,6 @@
 ---
 title: "My Three Fathers: A Memoir"
-url: https://jamielorente.com/book/
+url: https://jamieleighlorente.com/book/
 description: "My Three Fathers: A Memoir by Jamie Leigh Lorente (Sibylline Press, 2026). A daughter's ten-year journey to understand the three fathers who shaped her."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
@@ -16,7 +16,7 @@ A daughter’s ten-year journey to understand the three fathers who shaped her, 
 
 → [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
-→ [Invite Jamie to your event](https://jamielorente.com/events/#invite)
+→ [Invite Jamie to your event](https://jamieleighlorente.com/events/#invite)
 
 Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) · [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) · [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
 
@@ -47,4 +47,4 @@ She reconnects with her biological father, a Cuban exile living on an aging wood
 
 Book clubs and reading groups can invite Jamie to join a discussion of *My Three Fathers*.
 
-→ [Invite Jamie to your book club](https://jamielorente.com/events/?inquiry=book-club#invite)
+→ [Invite Jamie to your book club](https://jamieleighlorente.com/events/?inquiry=book-club#invite)

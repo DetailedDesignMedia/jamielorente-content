@@ -1,6 +1,6 @@
 ---
 title: "Jamie Leigh Lorente — Author, Filmmaker, Educator"
-url: https://jamielorente.com/
+url: https://jamieleighlorente.com/
 description: "Jamie Leigh Lorente is a Cuban-American writer, filmmaker, and educator, and the author of My Three Fathers: A Memoir (Sibylline Press, 2026)."
 author: Jamie Leigh Lorente
 last_updated: 2026-12-14
@@ -16,7 +16,11 @@ Author of *My Three Fathers: A Memoir*, published by Sibylline Press in 2026.
 
 → [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
-→ [Invite Jamie to speak](https://jamielorente.com/events/#invite)
+→ [Invite Jamie to speak](https://jamieleighlorente.com/events/#invite)
+
+![Jamie Leigh Lorente smiling in a brown jacket at a sunny marina]({{img:portrait}})
+
+Photo: Andrea Salazar
 
 ## *My Three Fathers: A Memoir*
 
@@ -30,37 +34,37 @@ Paperback, 280 pages. Published September 29, 2026 by Sibylline Press.
 
 → [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
-→ [Read about the book](https://jamielorente.com/book/)
+→ [Read about the book](https://jamieleighlorente.com/book/)
 
 Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) · [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) · [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
 
 ## Workshops, mentorship, and film
 
-The same question runs through all of Jamie's work: what is the story underneath? She explores it with writing groups, with individual writers, and on screen.
+The same question runs through all of Jamie's work: what is the story underneath? She explores this with writing groups, with individual writers, and on screen.
 
 ### Writing workshops
 
 Virtual and in-person workshops on memoir, screenwriting, and adaptation for writing groups, schools, and literary and arts organizations.
 
-[See the workshops](https://jamielorente.com/workshops/)
+[See the workshops](https://jamieleighlorente.com/workshops/)
 
 ### Writing mentorship
 
 One-on-one guidance for memoir, creative nonfiction, and screenplays, from finding the heart of the story to developmental feedback.
 
-[Ask about mentorship](https://jamielorente.com/mentorship/)
+[Ask about mentorship](https://jamieleighlorente.com/mentorship/)
 
 ### Documentary and narrative film
 
 Work as a writer, director, and producer, including the short documentary *My Body Is*, about the healing power of poetry.
 
-[See the film work](https://jamielorente.com/film/)
+[See the film work](https://jamieleighlorente.com/film/)
 
 ## About Jamie
 
 Jamie Leigh Lorente is a Cuban-American writer, filmmaker, educator, veteran, and advocate. She is the author of *My Three Fathers: A Memoir* (Sibylline Press, 2026) and holds an MFA in Writing from Pacific University. She teaches screenwriting at San Francisco Film School, mentors writers, and facilitates creative writing workshops. Her multidisciplinary work explores identity, belonging, survival, and the transformative power of reclaiming our narratives.
 
-[Read Jamie’s full bio](https://jamielorente.com/about/)
+[Read Jamie’s full bio](https://jamieleighlorente.com/about/)
 
 ## Jamie’s Substack and Instagram
 
