@@ -1,6 +1,6 @@
 # Jamie Leigh Lorente - full site content
 
-> Every page of https://jamielorente.com as markdown, current as of 2026-12-14.
+> Every page of https://jamieleighlorente.com as markdown, current as of 2026-12-14.
 
 ## Key facts
 
@@ -17,7 +17,7 @@
 - Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*
 - Films: *My Body Is* (short documentary about the healing power of poetry); *Writing at the Edge: Mesa Refuge* (micro-documentary, director); micro-documentaries in collaboration with the Bolinas Film Festival
 - Themes: identity, belonging, generational trauma, resilience, survival, reclaiming our narratives - "the story underneath the story"
-- Booking and inquiries: https://jamielorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, and film collaboration)
+- Booking and inquiries: https://jamieleighlorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, and film collaboration)
 - Newsletter: https://writingthestoryunderneath.substack.com/
 - Instagram: https://www.instagram.com/jamie_leigh_lorente/
 
@@ -26,10 +26,10 @@
 - **Who is Jamie Leigh Lorente?** A first-generation Cuban-American writer, filmmaker, educator, veteran, and advocate, and the author of *My Three Fathers: A Memoir* (Sibylline Press, 2026). She teaches screenwriting at San Francisco Film School.
 - **What is *My Three Fathers* about?** A daughter's ten-year journey to understand the three men who shaped her: her biological father, a Cuban exile; the Cherokee-Jewish Army father who raised her; and her Iranian stepfather. It includes a trip to Cuba with her biological father to scatter his mother's ashes.
 - **Where can I buy *My Three Fathers*?** From the publisher, Sibylline Press (https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir), and from Bookshop.org (https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287), Amazon (https://www.amazon.com/dp/B0G6SRBPN2), and Barnes & Noble (https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287). Local bookstores can order it by ISBN 9798897400287.
-- **Does Jamie visit book clubs?** Yes. Book clubs and reading groups can invite her to join a discussion of the book through https://jamielorente.com/events/?inquiry=book-club#invite
-- **What workshops does Jamie teach?** Finding the Story Underneath the Story; From Page to Screen (adaptation); The Art and Craft of Screenwriting; Writing to Reclaim Our Narratives (in development); and customized workshops and retreats. Virtual or in person. Details: https://jamielorente.com/workshops/
-- **Does Jamie offer one-on-one mentorship?** Yes, for memoir, creative nonfiction, screenwriting, story structure, book-to-screen adaptation, and developmental manuscript or screenplay feedback. Details: https://jamielorente.com/mentorship/
-- **How do I book Jamie for an event, podcast, or class?** Use the inquiry form at https://jamielorente.com/events/#invite
+- **Does Jamie visit book clubs?** Yes. Book clubs and reading groups can invite her to join a discussion of the book through https://jamieleighlorente.com/events/?inquiry=book-club#invite
+- **What workshops does Jamie teach?** Finding the Story Underneath the Story; From Page to Screen (adaptation); The Art and Craft of Screenwriting; Writing to Reclaim Our Narratives (in development); and customized workshops and retreats. Virtual or in person. Details: https://jamieleighlorente.com/workshops/
+- **Does Jamie offer one-on-one mentorship?** Yes, for memoir, creative nonfiction, screenwriting, story structure, book-to-screen adaptation, and developmental manuscript or screenplay feedback. Details: https://jamieleighlorente.com/mentorship/
+- **How do I book Jamie for an event, podcast, or class?** Use the inquiry form at https://jamieleighlorente.com/events/#invite
 - **Where can I hear Jamie interviewed?** Let's Talk Memoir, episode 260, with Ronit Plank (https://ronitplank.com/2026/09/22/lets-talk-memoir-episode-260-jamie-leigh-lorente/); The BTI Video Podcast, episode 3 (https://www.youtube.com/watch?v=FY4pUhL1cxg); AM Northwest on KATU Portland (https://katu.com/amnw/am-northwest-books-authors/my-three-fathers-author-jamie-leigh-lorente).
 
 
@@ -37,7 +37,7 @@
 
 # Jamie Leigh Lorente - Author, Filmmaker, Educator
 
-Source: https://jamielorente.com/
+Source: https://jamieleighlorente.com/
 
 ## Jamie Leigh Lorente
 
@@ -47,7 +47,11 @@ Author of *My Three Fathers: A Memoir*, published by Sibylline Press in 2026.
 
 -> [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
--> [Invite Jamie to speak](https://jamielorente.com/events/#invite)
+-> [Invite Jamie to speak](https://jamieleighlorente.com/events/#invite)
+
+![Jamie Leigh Lorente smiling in a brown jacket at a sunny marina]({{img:portrait}})
+
+Photo: Andrea Salazar
 
 ## *My Three Fathers: A Memoir*
 
@@ -61,37 +65,37 @@ Paperback, 280 pages. Published September 29, 2026 by Sibylline Press.
 
 -> [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
--> [Read about the book](https://jamielorente.com/book/)
+-> [Read about the book](https://jamieleighlorente.com/book/)
 
 Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) | [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) | [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
 
 ## Workshops, mentorship, and film
 
-The same question runs through all of Jamie's work: what is the story underneath? She explores it with writing groups, with individual writers, and on screen.
+The same question runs through all of Jamie's work: what is the story underneath? She explores this with writing groups, with individual writers, and on screen.
 
 ### Writing workshops
 
 Virtual and in-person workshops on memoir, screenwriting, and adaptation for writing groups, schools, and literary and arts organizations.
 
-[See the workshops](https://jamielorente.com/workshops/)
+[See the workshops](https://jamieleighlorente.com/workshops/)
 
 ### Writing mentorship
 
 One-on-one guidance for memoir, creative nonfiction, and screenplays, from finding the heart of the story to developmental feedback.
 
-[Ask about mentorship](https://jamielorente.com/mentorship/)
+[Ask about mentorship](https://jamieleighlorente.com/mentorship/)
 
 ### Documentary and narrative film
 
 Work as a writer, director, and producer, including the short documentary *My Body Is*, about the healing power of poetry.
 
-[See the film work](https://jamielorente.com/film/)
+[See the film work](https://jamieleighlorente.com/film/)
 
 ## About Jamie
 
 Jamie Leigh Lorente is a Cuban-American writer, filmmaker, educator, veteran, and advocate. She is the author of *My Three Fathers: A Memoir* (Sibylline Press, 2026) and holds an MFA in Writing from Pacific University. She teaches screenwriting at San Francisco Film School, mentors writers, and facilitates creative writing workshops. Her multidisciplinary work explores identity, belonging, survival, and the transformative power of reclaiming our narratives.
 
-[Read Jamie's full bio](https://jamielorente.com/about/)
+[Read Jamie's full bio](https://jamieleighlorente.com/about/)
 
 ## Jamie's Substack and Instagram
 
@@ -105,11 +109,15 @@ Memoir shorts, poetry, and essays. Join Jamie in an ongoing exploration of story
 
 # About Jamie Leigh Lorente
 
-Source: https://jamielorente.com/about/
+Source: https://jamieleighlorente.com/about/
 
 ## About Jamie Leigh Lorente
 
 A first-generation Cuban-American writer who teaches screenwriting at San Francisco Film School and mentors writers of memoir and film.
+
+![Jamie Leigh Lorente at a marina with sailboat masts behind her]({{img:portrait}})
+
+Photo: Andrea Salazar
 
 ## Biography
 
@@ -146,17 +154,17 @@ Identity, belonging, generational trauma, and resilience run through her memoir,
 
 ## Bio and headshot for organizers
 
-Event organizers and media are welcome to use Jamie's bio and headshot. Download both below, or send an inquiry for anything else you need.
+Event organizers and media are welcome to use Jamie's bio and headshot. Please credit the headshot to Andrea Salazar. Download both below, or send an inquiry for anything else you need.
 
--> [Download the headshot](https://jamielorente.com/wp-content/uploads/)
+-> [Download the headshot](https://jamieleighlorente.com/wp-content/uploads/)
 
--> [Download the bio (PDF)](https://jamielorente.com/about/)
+-> [Download the bio (PDF)](https://jamieleighlorente.com/about/)
 
 ---
 
 # My Three Fathers: A Memoir
 
-Source: https://jamielorente.com/book/
+Source: https://jamieleighlorente.com/book/
 
 ## *My Three Fathers: A Memoir*
 
@@ -166,7 +174,7 @@ A daughter's ten-year journey to understand the three fathers who shaped her, an
 
 -> [Buy the book](https://shop.sibyllinepress.com/products/my-three-fathers-a-memoir)
 
--> [Invite Jamie to your event](https://jamielorente.com/events/#invite)
+-> [Invite Jamie to your event](https://jamieleighlorente.com/events/#invite)
 
 Also at [Bookshop.org](https://bookshop.org/p/books/my-three-fathers-a-memoir-jamie-leigh-lorente/e73f438a544cc867?ean=9798897400287) | [Amazon](https://www.amazon.com/dp/B0G6SRBPN2) | [Barnes & Noble](https://www.barnesandnoble.com/w/my-three-fathers-jamie-leigh-lorente/1148947166?ean=9798897400287), or ask your local bookstore.
 
@@ -197,19 +205,19 @@ She reconnects with her biological father, a Cuban exile living on an aging wood
 
 Book clubs and reading groups can invite Jamie to join a discussion of *My Three Fathers*.
 
--> [Invite Jamie to your book club](https://jamielorente.com/events/?inquiry=book-club#invite)
+-> [Invite Jamie to your book club](https://jamieleighlorente.com/events/?inquiry=book-club#invite)
 
 ---
 
 # Writing and Screenwriting Workshops
 
-Source: https://jamielorente.com/workshops/
+Source: https://jamieleighlorente.com/workshops/
 
 ## Writing and screenwriting workshops
 
 For individual writers, writing communities, schools, and literary and arts organizations, offered virtually and in person.
 
--> [Ask about a workshop](https://jamielorente.com/events/?inquiry=workshop#invite)
+-> [Ask about a workshop](https://jamieleighlorente.com/events/?inquiry=workshop#invite)
 
 ## How Jamie teaches
 
@@ -245,19 +253,19 @@ Tailored creative learning for organizations, writing groups, and educational in
 - Multi-week series
 - Retreat facilitation
 
--> [Ask about a workshop](https://jamielorente.com/events/?inquiry=workshop#invite)
+-> [Ask about a workshop](https://jamieleighlorente.com/events/?inquiry=workshop#invite)
 
 ---
 
 # One-on-One Writing Mentorship
 
-Source: https://jamielorente.com/mentorship/
+Source: https://jamieleighlorente.com/mentorship/
 
 ## One-on-one writing mentorship
 
 Every writer has a story only they can tell. My role as a writing mentor is to help you discover the heart of that story, develop your creative voice, and find the structure that allows your work to become what it wants to be.
 
--> [Ask about mentorship](https://jamielorente.com/events/?inquiry=mentorship#invite)
+-> [Ask about mentorship](https://jamieleighlorente.com/events/?inquiry=mentorship#invite)
 
 ## What mentorship covers
 
@@ -279,19 +287,19 @@ Mentorship is individual guidance, separate from Jamie's group workshops.
 
 Send a short note about your project and where you are with it. Jamie will be in touch to set up a first conversation about working together.
 
--> [Ask about mentorship](https://jamielorente.com/events/?inquiry=mentorship#invite)
+-> [Ask about mentorship](https://jamieleighlorente.com/events/?inquiry=mentorship#invite)
 
 ---
 
 # Documentary and Narrative Film
 
-Source: https://jamielorente.com/film/
+Source: https://jamieleighlorente.com/film/
 
 ## Documentary and narrative film
 
 Jamie works across documentary and narrative storytelling, drawn to character-driven stories about identity, the body, and the narratives we inherit.
 
--> [Start a film conversation](https://jamielorente.com/events/?inquiry=film#invite)
+-> [Start a film conversation](https://jamieleighlorente.com/events/?inquiry=film#invite)
 
 ## Documentary work
 
@@ -321,19 +329,19 @@ Jamie writes for the screen and teaches screenwriting at San Francisco Film Scho
 
 Jamie welcomes conversations with filmmakers, producers, artists, and organizations about meaningful, character-driven stories.
 
--> [Start a film conversation](https://jamielorente.com/events/?inquiry=film#invite)
+-> [Start a film conversation](https://jamieleighlorente.com/events/?inquiry=film#invite)
 
 ---
 
 # Events and Booking
 
-Source: https://jamielorente.com/events/
+Source: https://jamieleighlorente.com/events/
 
 ## Readings, talks, and appearances
 
 Find Jamie's upcoming and past events, or invite her to your book club, classroom, festival, podcast, or organization.
 
--> [Invite Jamie](https://jamielorente.com/events/#invite)
+-> [Invite Jamie](https://jamieleighlorente.com/events/#invite)
 
 ## Upcoming events
 
@@ -353,13 +361,13 @@ Author talks, readings, book clubs, literary events, speaking engagements, panel
 
 Tell her a little about what you have in mind and she will be in touch.
 
-Send an inquiry with the form at <https://jamielorente.com/events/#invite> (name, email, organization, type of inquiry, proposed date, location, message).
+Send an inquiry with the form at <https://jamieleighlorente.com/events/#invite> (name, email, organization, type of inquiry, proposed date, location, message).
 
 ---
 
 # Privacy Policy
 
-Source: https://jamielorente.com/privacy-policy/
+Source: https://jamieleighlorente.com/privacy-policy/
 
 ## Privacy policy
 
@@ -367,7 +375,7 @@ What this website collects, why, and how to have your information removed.
 
 ## Who this policy covers
 
-This policy explains what happens to information you share on jamielorente.com, the website of author Jamie Leigh Lorente.
+This policy explains what happens to information you share on jamieleighlorente.com, the website of author Jamie Leigh Lorente.
 
 ## Information you send through the inquiry form
 
@@ -395,7 +403,7 @@ Inquiries are kept for as long as they are useful for corresponding with you and
 
 ## Your choices
 
-To see, correct, or delete the information you have sent, [send a request through the inquiry form](https://jamielorente.com/events/#invite). You will get a reply by email.
+To see, correct, or delete the information you have sent, [send a request through the inquiry form](https://jamieleighlorente.com/events/#invite). You will get a reply by email.
 
 This site is not directed to children under 13 and does not knowingly collect their information.
 
