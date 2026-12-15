@@ -14,12 +14,15 @@ Clean markdown copies of every page on [jamieleighlorente.com](https://jamieleig
 - Review: Kirkus Reviews called it "An affecting account of one woman's difficult journey to selfhood." (https://www.kirkusreviews.com/book-reviews/jamie-leigh-lorente/my-three-fathers/)
 - Goodreads: book https://www.goodreads.com/book/show/245207170; author profile https://www.goodreads.com/author/show/65177977.Jamie_Leigh_Lorente
 - Wikidata: Jamie Leigh Lorente https://www.wikidata.org/wiki/Q142574953; My Three Fathers https://www.wikidata.org/wiki/Q142575061
-- Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Nailed Magazine*, *Onward*
+- Other published work: *Poetic Prosthesis: Trauma and Language in Contemporary Veterans' Writing* (Edinburgh University Press, 2022), *My Teeth Don't Chew on Shrapnel*, *Onward*
 - Films: *My Body Is* (short documentary about the healing power of poetry); *Writing at the Edge: Mesa Refuge* (micro-documentary, director); micro-documentaries in collaboration with the Bolinas Film Festival
 - Themes: identity, belonging, generational trauma, resilience, survival, reclaiming our narratives — "the story underneath the story"
 - Booking and inquiries: https://jamieleighlorente.com/events/#invite (author talks, readings, book clubs, panels, podcasts and media, workshops, retreats, guest teaching, mentorship, and film collaboration)
 - Newsletter: https://writingthestoryunderneath.substack.com/
 - Instagram: https://www.instagram.com/jamie_leigh_lorente/
+- YouTube: https://www.youtube.com/@jamieleighlorente
+- Amazon author page: https://www.amazon.com/stores/Jamie-Leigh-Lorente/author/B0HW39P8GN
+- Advance praise: David Bradley, Sonya Lea, Mike Copperman, Debra Gwartney, and Liza Losada Schor (full blurbs on https://jamieleighlorente.com/book/)
 
 ## Files
 
@@ -36,4 +39,4 @@ Clean markdown copies of every page on [jamieleighlorente.com](https://jamieleig
 
 Also: [llms.txt](llms.txt) (site index for AI assistants, also live at https://jamieleighlorente.com/llms.txt) and [llms-full.txt](llms-full.txt) (all pages in one file).
 
-Last updated 2026-12-14. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
+Last updated 2026-12-15. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
